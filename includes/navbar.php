@@ -57,7 +57,6 @@ $pagina = basename($_SERVER['PHP_SELF']);
 
             <a href="carrito.php" class="btn btn-outline-dark">
                 <i class="bi bi-bag me-1"></i> Carrito
-                <span class="badge bg-dark text-white ms-1 rounded-pill">0</span>
             </a>
         </div>
     </div>
