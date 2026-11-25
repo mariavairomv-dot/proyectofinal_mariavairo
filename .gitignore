@@ -4,3 +4,5 @@ __MACOSX/
 
 # Configuración de VS Code
 .vscode/
+# Documentos de entrega (capturas con datos personales, no se suben a GitHub)
+entregas/
