@@ -79,9 +79,10 @@ $total = 0;
                                 <form action="actualizar_carrito.php" method="post" class="d-flex gap-2">
                                     <input type="hidden" name="id_carrito" value="<?php echo $item["id_carrito"]; ?>">
                                     <input type="number" name="cantidad" class="form-control form-control-sm"
-                                           value="<?php echo $item["cantidad"]; ?>" min="1" max="<?php echo $item["existencias"]; ?>" required>
+                                           value="<?php echo $item["cantidad"]; ?>" min="1" required>
                                     <button type="submit" class="btn btn-sm btn-outline-dark">Actualizar</button>
                                 </form>
+                                <small class="text-muted">Disponibles: <?php echo $item["existencias"]; ?></small>
                             </td>
                             <td>$<?php echo number_format($subtotal, 2); ?></td>
                             <td>
