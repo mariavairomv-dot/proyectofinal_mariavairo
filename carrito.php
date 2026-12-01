@@ -43,6 +43,11 @@ $total = 0;
             <div class="alert alert-warning">No hay suficientes piezas en el almacén para esa cantidad.</div>
         <?php } ?>
 
+        <?php if (isset($_GET["comprado"])) { ?>
+            <div class="alert alert-success">
+                <i class="bi bi-check-circle"></i> ¡Gracias por tu compra! Tu pedido quedó registrado.
+            </div>
+        <?php } ?>
         <?php if (mysqli_num_rows($resultado) == 0) { ?>
 
             <div class="alert alert-light border">Tu carrito está vacío.</div>
@@ -97,7 +102,14 @@ $total = 0;
                 </table>
             </div>
 
-            <a href="catalogo.php" class="btn btn-link">Seguir comprando</a>
+                        <div class="d-flex justify-content-between flex-wrap gap-2">
+                <a href="catalogo.php" class="btn btn-link">Seguir comprando</a>
+                <form action="finalizar_compra.php" method="post">
+                    <button type="submit" class="btn btn-dark btn-lg">
+                        <i class="bi bi-credit-card"></i> Finalizar compra
+                    </button>
+                </form>
+            </div>
 
         <?php } ?>
     </main>
