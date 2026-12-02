@@ -26,15 +26,15 @@ $valor_inventario = 0;
     <?php include "includes/head.php"; ?>
     <title>Administrador | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
-        <h1 class="fw-bold">Panel de administrador</h1>
+        <h1 class="fw-bold text-cafe">Panel de administrador</h1>
         <p class="text-muted">Reporte de inventario</p>
 
         <div class="d-flex flex-wrap gap-2 mb-4">
-            <a href="agregar_producto.php" class="btn btn-dark">
+            <a href="agregar_producto.php" class="btn btn-rosa">
                 <i class="bi bi-plus-lg"></i> Agregar producto
             </a>
             <a href="historial.php" class="btn btn-outline-dark">
@@ -46,7 +46,7 @@ $valor_inventario = 0;
             <div class="alert alert-success">Producto actualizado correctamente.</div>
         <?php } ?>
 
-        <div class="table-responsive">
+        <div class="table-responsive bg-white rounded-4 shadow-sm p-3">
             <table class="table align-middle">
                 <tr>
                     <th>Producto</th>

@@ -5,11 +5,11 @@
     <?php include "includes/head.php"; ?>
     <title>Contacto | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
-        <h1 class="fw-bold">Contacto</h1>
+        <h1 class="fw-bold text-cafe">Contacto</h1>
         <p class="text-muted mb-4">¿Tienes dudas sobre un producto o tu pedido? Estamos para ayudarte.</p>
 
         <?php if (isset($_GET["enviado"])) { ?>
@@ -64,7 +64,7 @@
 
             <!-- Columna derecha: formulario -->
             <div class="col-lg-7">
-                <div class="card">
+                <div class="card border-0 shadow-sm rounded-4">
                     <div class="card-body">
                         <h5 class="fw-bold mb-3">Envíanos un mensaje</h5>
                         <form action="procesar_contacto.php" method="post">
@@ -80,7 +80,7 @@
                                 <label for="mensaje" class="form-label">Mensaje:</label>
                                 <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
                             </div>
-                            <button type="submit" class="btn btn-dark">
+                            <button type="submit" class="btn btn-rosa">
                                 <i class="bi bi-send"></i> Enviar mensaje
                             </button>
                         </form>

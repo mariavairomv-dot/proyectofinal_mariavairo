@@ -27,11 +27,11 @@ $total = 0;
     <?php include "includes/head.php"; ?>
     <title>Carrito | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
-        <h1 class="fw-bold mb-4">Mi carrito</h1>
+        <h1 class="fw-bold text-cafe mb-4">Mi carrito</h1>
 
         <?php if (isset($_GET["actualizado"])) { ?>
             <div class="alert alert-success">Cantidad actualizada.</div>
@@ -51,11 +51,11 @@ $total = 0;
         <?php if (mysqli_num_rows($resultado) == 0) { ?>
 
             <div class="alert alert-light border">Tu carrito está vacío.</div>
-            <a href="catalogo.php" class="btn btn-dark">Ir al catálogo</a>
+            <a href="catalogo.php" class="btn btn-rosa">Ir al catálogo</a>
 
         <?php } else { ?>
 
-            <div class="table-responsive">
+            <div class="table-responsive bg-white rounded-4 shadow-sm p-3">
                 <table class="table align-middle">
                     <tr>
                         <th>Producto</th>
@@ -104,9 +104,9 @@ $total = 0;
             </div>
 
                         <div class="d-flex justify-content-between flex-wrap gap-2">
-                <a href="catalogo.php" class="btn btn-link">Seguir comprando</a>
+                <a href="catalogo.php" class="btn btn-link text-rosa">Seguir comprando</a>
                 <form action="finalizar_compra.php" method="post">
-                    <button type="submit" class="btn btn-dark btn-lg">
+                    <button type="submit" class="btn btn-rosa btn-lg">
                         <i class="bi bi-credit-card"></i> Finalizar compra
                     </button>
                 </form>

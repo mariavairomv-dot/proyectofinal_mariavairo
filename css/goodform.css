@@ -1,0 +1,12 @@
+/* Colores de la marca Good Form.
+   Solo colores: el diseño se hace con clases de Bootstrap. */
+
+   .bg-nude  { background-color: #f6ede6; }
+   .bg-rosa  { background-color: #e8c9c1; }
+   .bg-cafe  { background-color: #3b2f2f; }
+   
+   .text-rosa { color: #9a5750; }
+   .text-cafe { color: #3b2f2f; }
+   
+   .btn-rosa { background-color: #9a5750; border-color: #9a5750; color: #ffffff; }
+   .btn-rosa:hover { background-color: #7f463f; border-color: #7f463f; color: #ffffff; }

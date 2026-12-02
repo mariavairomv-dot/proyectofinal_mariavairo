@@ -33,21 +33,21 @@ $categorias = mysqli_query($con, "SELECT id_categoria, nombre FROM categorias;")
     <?php include "includes/head.php"; ?>
     <title>Editar producto | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-8">
 
-                <h1 class="fw-bold">Editar producto</h1>
+                <h1 class="fw-bold text-cafe">Editar producto</h1>
                 <p class="text-muted mb-4">Cambia los datos y presiona "Guardar cambios".</p>
 
                 <?php if (isset($_GET["error"])) { ?>
                     <div class="alert alert-danger">No se pudo guardar. Revisa que la foto sea una imagen de máximo 2 MB.</div>
                 <?php } ?>
 
-                <div class="card">
+                <div class="card border-0 shadow-sm rounded-4">
                     <div class="card-body">
                         <form action="procesar_editar.php" method="post" enctype="multipart/form-data">
 
@@ -114,8 +114,8 @@ $categorias = mysqli_query($con, "SELECT id_categoria, nombre FROM categorias;")
                                 <div class="form-text">Déjalo vacío para conservar la foto actual. JPG o PNG, máximo 2 MB.</div>
                             </div>
 
-                            <button type="submit" class="btn btn-dark">Guardar cambios</button>
-                            <a href="admin.php" class="btn btn-link">Cancelar</a>
+                            <button type="submit" class="btn btn-rosa">Guardar cambios</button>
+                            <a href="admin.php" class="btn btn-link text-rosa">Cancelar</a>
                         </form>
                     </div>
                 </div>

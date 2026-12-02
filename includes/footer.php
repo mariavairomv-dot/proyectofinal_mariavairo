@@ -1,4 +1,4 @@
-<footer class="py-5 bg-dark mt-5">
+<footer class="py-5 bg-cafe mt-5">
     <div class="container px-4 px-lg-5">
         <div class="row text-white text-center text-md-start g-3">
             <div class="col-md-6">

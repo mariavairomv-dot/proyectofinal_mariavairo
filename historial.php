@@ -27,11 +27,11 @@ $total_vendido = 0;
     <?php include "includes/head.php"; ?>
     <title>Historial de compras | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
-        <h1 class="fw-bold">Historial de compras</h1>
+        <h1 class="fw-bold text-cafe">Historial de compras</h1>
         <p class="text-muted">Todas las compras realizadas en la tienda.</p>
 
         <a href="admin.php" class="btn btn-outline-dark mb-4">
@@ -44,7 +44,7 @@ $total_vendido = 0;
 
         <?php } else { ?>
 
-            <div class="table-responsive">
+            <div class="table-responsive bg-white rounded-4 shadow-sm p-3">
                 <table class="table align-middle">
                     <tr>
                         <th>#</th>

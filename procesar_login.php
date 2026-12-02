@@ -25,10 +25,10 @@ if ($row && password_verify($contrasena, $row["contrasena"])) {
     $_SESSION["rol"]        = $row["rol"];
 
     $mensaje = "<div class='alert alert-success'>¡Bienvenida, " . $row["nombre"] . "! Iniciaste sesión correctamente.</div>";
-    $boton   = "<a href='catalogo.php' class='btn btn-dark'>Ir al catálogo</a>";
+    $boton   = "<a href='catalogo.php' class='btn btn-rosa'>Ir al catálogo</a>";
 } else {
     $mensaje = "<div class='alert alert-danger'>Correo o contraseña incorrectos.</div>";
-    $boton   = "<a href='login.php' class='btn btn-dark'>Intentar de nuevo</a>";
+    $boton   = "<a href='login.php' class='btn btn-rosa'>Intentar de nuevo</a>";
 }
 
 mysqli_close($con);
@@ -39,13 +39,13 @@ mysqli_close($con);
     <?php include "includes/head.php"; ?>
     <title>Iniciar sesión | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-6">
-                <h1 class="fw-bold mb-4">Iniciar sesión</h1>
+                <h1 class="fw-bold text-cafe mb-4">Iniciar sesión</h1>
                 <?php echo $mensaje; ?>
                 <?php echo $boton; ?>
             </div>

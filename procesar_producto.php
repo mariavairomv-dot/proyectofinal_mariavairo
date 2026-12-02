@@ -56,16 +56,16 @@ mysqli_close($con);
     <?php include "includes/head.php"; ?>
     <title>Agregar producto | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-8">
-                <h1 class="fw-bold mb-4">Agregar producto</h1>
+                <h1 class="fw-bold text-cafe mb-4">Agregar producto</h1>
                 <?php echo $mensaje; ?>
-                <a href="agregar_producto.php" class="btn btn-dark">Agregar otro</a>
-                <a href="admin.php" class="btn btn-link">Volver al panel</a>
+                <a href="agregar_producto.php" class="btn btn-rosa">Agregar otro</a>
+                <a href="admin.php" class="btn btn-link text-rosa">Volver al panel</a>
             </div>
         </div>
     </main>

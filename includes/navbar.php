@@ -4,8 +4,8 @@ $pagina = basename($_SERVER['PHP_SELF']);
 ?>
 <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
     <div class="container px-4 px-lg-5">
-        <a class="navbar-brand fw-bold" href="index.php">
-            <i class="bi bi-flower1"></i> Good Form
+    <a class="navbar-brand fw-bold text-cafe" href="index.php">
+            <i class="bi bi-flower1 text-rosa"></i> Good Form
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
@@ -55,7 +55,7 @@ $pagina = basename($_SERVER['PHP_SELF']);
                 </li>
             </ul>
 
-            <a href="carrito.php" class="btn btn-outline-dark">
+            <a href="carrito.php" class="btn btn-rosa">
                 <i class="bi bi-bag me-1"></i> Carrito
             </a>
         </div>

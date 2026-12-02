@@ -5,17 +5,17 @@
     <?php include "includes/head.php"; ?>
     <title>Iniciar sesión | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-6">
 
-                <h1 class="fw-bold">Iniciar sesión</h1>
+                <h1 class="fw-bold text-cafe">Iniciar sesión</h1>
                 <p class="text-muted mb-4">Entra con tu correo y contraseña.</p>
 
-                <div class="card">
+                <div class="card border-0 shadow-sm rounded-4">
                     <div class="card-body">
                         <form action="procesar_login.php" method="post">
 
@@ -29,8 +29,8 @@
                                 <input type="password" class="form-control" id="contrasena" placeholder="Ingrese su contraseña" name="contrasena" required>
                             </div>
 
-                            <button type="submit" class="btn btn-dark">Iniciar sesión</button>
-                            <a href="registro.php" class="btn btn-link">¿No tienes cuenta? Crea una</a>
+                            <button type="submit" class="btn btn-rosa">Iniciar sesión</button>
+                            <a href="registro.php" class="btn btn-link text-rosa">¿No tienes cuenta? Crea una</a>
                         </form>
                     </div>
                 </div>

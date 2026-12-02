@@ -23,17 +23,17 @@ mysqli_close($con);
     <?php include "includes/head.php"; ?>
     <title>Mi perfil | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-8">
 
-                <h1 class="fw-bold">Mi perfil</h1>
+                <h1 class="fw-bold text-cafe">Mi perfil</h1>
                 <p class="text-muted mb-4">Esta es la información de tu cuenta.</p>
 
-                <div class="card">
+                <div class="card border-0 shadow-sm rounded-4">
                     <div class="card-body">
                         <table class="table mb-0">
                             <tr>

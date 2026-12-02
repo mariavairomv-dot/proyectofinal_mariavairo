@@ -27,7 +27,7 @@ $row = mysqli_fetch_array($resultado);
 if ($row) {
     // Sí encontró una fila: el correo ya está registrado
     $mensaje = "<div class='alert alert-danger'>Ya existe una cuenta con ese correo.</div>";
-    $boton   = "<a href='registro.php' class='btn btn-dark'>Volver al registro</a>";
+    $boton   = "<a href='registro.php' class='btn btn-rosa'>Volver al registro</a>";
 } else {
     // No encontró nada: guardamos al usuario nuevo
     $sql = "INSERT INTO usuarios (nombre, correo, contrasena, fecha_nacimiento, num_tarjeta, direccion)
@@ -35,10 +35,10 @@ if ($row) {
 
     if (mysqli_query($con, $sql)) {
         $mensaje = "<div class='alert alert-success'>¡Tu cuenta se creó correctamente, $nombre!</div>";
-        $boton   = "<a href='login.php' class='btn btn-dark'>Iniciar sesión</a>";
+        $boton   = "<a href='login.php' class='btn btn-rosa'>Iniciar sesión</a>";
     } else {
         $mensaje = "<div class='alert alert-danger'>Error al guardar: " . mysqli_error($con) . "</div>";
-        $boton   = "<a href='registro.php' class='btn btn-dark'>Volver al registro</a>";
+        $boton   = "<a href='registro.php' class='btn btn-rosa'>Volver al registro</a>";
     }
 }
 
@@ -50,13 +50,13 @@ mysqli_close($con);
     <?php include "includes/head.php"; ?>
     <title>Crear cuenta | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-8">
-                <h1 class="fw-bold mb-4">Crear cuenta</h1>
+                <h1 class="fw-bold text-cafe mb-4">Crear cuenta</h1>
                 <?php echo $mensaje; ?>
                 <?php echo $boton; ?>
             </div>

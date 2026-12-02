@@ -18,17 +18,17 @@ $categorias = mysqli_query($con, "SELECT id_categoria, nombre FROM categorias;")
     <?php include "includes/head.php"; ?>
     <title>Agregar producto | Good Form</title>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 bg-nude">
     <?php include "includes/navbar.php"; ?>
 
     <main class="container px-4 px-lg-5 my-5 flex-grow-1">
         <div class="row justify-content-center">
             <div class="col-md-8">
 
-                <h1 class="fw-bold">Agregar producto</h1>
+                <h1 class="fw-bold text-cafe">Agregar producto</h1>
                 <p class="text-muted mb-4">Llena los datos del producto nuevo.</p>
 
-                <div class="card">
+                <div class="card border-0 shadow-sm rounded-4">
                     <div class="card-body">
                         <form action="procesar_producto.php" method="post" enctype="multipart/form-data">
 
@@ -81,8 +81,8 @@ $categorias = mysqli_query($con, "SELECT id_categoria, nombre FROM categorias;")
                                 <div class="form-text">JPG o PNG, máximo 2 MB.</div>
                             </div>
 
-                            <button type="submit" class="btn btn-dark">Guardar producto</button>
-                            <a href="admin.php" class="btn btn-link">Cancelar</a>
+                            <button type="submit" class="btn btn-rosa">Guardar producto</button>
+                            <a href="admin.php" class="btn btn-link text-rosa">Cancelar</a>
                         </form>
                     </div>
                 </div>
