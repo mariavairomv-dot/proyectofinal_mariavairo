@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: db
--- Tiempo de generación: 12-11-2026 a las 03:57:18
+-- Tiempo de generación: 03-12-2026 a las 03:31:00
 -- Versión del servidor: 8.1.0
 -- Versión de PHP: 8.3.26
 
@@ -46,18 +46,6 @@ CREATE TABLE `categorias` (
   `descripcion` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
---
--- Volcado de datos para la tabla `categorias`
---
-
-INSERT INTO `categorias` (`id_categoria`, `nombre`, `descripcion`) VALUES
-(1, 'Mats', 'Mats de Pilates y yoga con distintos grosores y texturas'),
-(2, 'Calcetines grip', 'Calcetines antideslizantes para Pilates, barre y baile'),
-(3, 'Termos', 'Termos y botellas para mantenerte hidratada'),
-(4, 'Bandas y props', 'Bandas de resistencia, aros, pelotas y bloques'),
-(5, 'Bolsos', 'Bolsos y mochilas para llevar tu equipo al estudio'),
-(6, 'Ropa y baile', 'Accesorios de baile y movimiento');
-
 -- --------------------------------------------------------
 
 --
@@ -76,6 +64,20 @@ CREATE TABLE `historial_compras` (
 -- --------------------------------------------------------
 
 --
+-- Estructura de tabla para la tabla `mensajes`
+--
+
+CREATE TABLE `mensajes` (
+  `id_mensaje` int NOT NULL,
+  `nombre` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `correo` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `mensaje` text COLLATE utf8mb4_unicode_ci NOT NULL,
+  `fecha_envio` datetime DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- --------------------------------------------------------
+
+--
 -- Estructura de tabla para la tabla `productos`
 --
 
@@ -83,7 +85,8 @@ CREATE TABLE `productos` (
   `id_producto` int NOT NULL,
   `nombre` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL,
   `descripcion` text COLLATE utf8mb4_unicode_ci NOT NULL,
-  `foto` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `foto` mediumblob NOT NULL,
+  `tipo_imagen` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
   `precio` decimal(10,2) NOT NULL,
   `cantidad` int NOT NULL DEFAULT '0',
   `fabricante` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL,
@@ -135,6 +138,12 @@ ALTER TABLE `historial_compras`
   ADD KEY `fk_historial_producto` (`id_producto`);
 
 --
+-- Indices de la tabla `mensajes`
+--
+ALTER TABLE `mensajes`
+  ADD PRIMARY KEY (`id_mensaje`);
+
+--
 -- Indices de la tabla `productos`
 --
 ALTER TABLE `productos`
@@ -162,13 +171,19 @@ ALTER TABLE `carrito`
 -- AUTO_INCREMENT de la tabla `categorias`
 --
 ALTER TABLE `categorias`
-  MODIFY `id_categoria` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id_categoria` int NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT de la tabla `historial_compras`
 --
 ALTER TABLE `historial_compras`
   MODIFY `id_compra` int NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `mensajes`
+--
+ALTER TABLE `mensajes`
+  MODIFY `id_mensaje` int NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT de la tabla `productos`
